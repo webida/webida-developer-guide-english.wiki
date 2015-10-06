@@ -1,11 +1,9 @@
-### API Reference
+## API Reference
 
   * Client API
   * Server API
 
-***
-
-### SDK Documentation
+## SDK Documentation
 
 #### &nbsp; Getting Started
  * [Creating a Simple Plugin](Creating a Simple Plugin)
@@ -28,9 +26,7 @@
  * webida.preference
  * ...
 
-***
-
-### Contribution Guides
+## Contribution Guides
  * Bug Reports
  * Documentation
  * Improvements
