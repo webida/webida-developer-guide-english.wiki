@@ -3,8 +3,6 @@
   * Client API
   * Server API
 
-======
-
 ### SDK Documentation
 
 #### &nbsp; Getting Started
@@ -27,8 +25,6 @@
  * webida.editor.example.multi-content
  * webida.preference
  * ...
-
-======
 
 ### Contribution Guides
  * Bug Reports
