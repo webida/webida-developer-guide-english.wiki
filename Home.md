@@ -26,7 +26,7 @@
  * webida.preference
  * ...
 
-## Contribution Guides
+## Contribution Guide
  * Bug Reports
  * Documentation
  * Improvements
