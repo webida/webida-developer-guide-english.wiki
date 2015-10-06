@@ -1,3 +1,5 @@
+Welcome to The Webida Developer Guide.
+
 ## API Reference
 
   * Client API
