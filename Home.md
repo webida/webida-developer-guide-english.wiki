@@ -6,7 +6,7 @@
 ## SDK Documentation
 
 #### &nbsp; Getting Started
- * [Creating a Simple Plugin](Creating a Simple Plugin)
+ * [[Creating a Simple Plugin]]
  * Creating an Extension Point
  * Creating an Simple View
  * Creating an Simple Editor
