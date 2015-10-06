@@ -1,10 +1,17 @@
 ### API Reference
 
+  * Client API
+  * Server API
+
+======
+
 ### SDK Documentation
 
 #### &nbsp; Getting Started
  * [Creating a Simple Plugin](Creating a Simple Plugin)
  * Creating an Extension Point
+ * Creating an Simple View
+ * Creating an Simple Editor
 
 #### &nbsp; Inside Webida Client
  * Overall Architecture
@@ -21,7 +28,9 @@
  * webida.preference
  * ...
 
-#### &nbsp; Contribution Guides
+======
+
+### Contribution Guides
  * Bug Reports
  * Documentation
  * Improvements
