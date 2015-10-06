@@ -3,7 +3,7 @@
 ### SDK Documentation
 
 #### &nbsp; Getting Started
- * [Creating a Simple Plugin](ko - Creating a Simple Plugin)
+ * [Creating a Simple Plugin](Creating a Simple Plugin)
  * Creating an Extension Point
 
 #### &nbsp; Inside Webida Client
