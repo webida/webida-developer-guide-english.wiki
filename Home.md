@@ -14,7 +14,7 @@
 #### &nbsp; Inside Webida Client
  * Overall Architecture
  * Plugin System
- * Pub/Sub System
+ * Event System
  * Part System
  * Menu System
 
