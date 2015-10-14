@@ -23,7 +23,7 @@
  * webida.editor.text-editor
  * webida.editor.example.svg
  * webida.editor.example.multi-content
- * webida.preference
+ * [webida.preference](https://github.com/webida/webida-client/blob/master/apps/ide/src/plugins/webida.preference/README.md#preference-plugin)
  * ...
 
 ## Contribution Guide
