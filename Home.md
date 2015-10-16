@@ -23,7 +23,7 @@
  * webida.editor.text-editor
  * webida.editor.example.svg
  * webida.editor.example.multi-content
- * [webida.ide.search-result](https://github.com/webida/webida-client/tree/master/apps/ide/src/plugins/webida.ide.search-result)
+ * [webida.ide.search-result](https://github.com/webida/webida-client/tree/master/apps/ide/src/plugins/webida.ide.search-result/README.md#search-result Plugin)
  * [webida.preference](https://github.com/webida/webida-client/blob/master/apps/ide/src/plugins/webida.preference/README.md#preference-plugin)
  * ...
 
