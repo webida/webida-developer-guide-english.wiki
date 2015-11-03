@@ -26,6 +26,7 @@
  * [webida.ide.search-result](https://github.com/webida/webida-client/tree/master/apps/ide/src/plugins/webida.ide.search-result/README.md#search-result-plugin)
  * [webida.locale](https://github.com/webida/webida-client/tree/master/apps/ide/src/plugins/webida.locale/README.md#locale-plugin)
  * [webida.preference](https://github.com/webida/webida-client/blob/master/apps/ide/src/plugins/webida.preference/README.md#preference-plugin)
+ * [webida.editor.code-editor.content-assist.calcium](https://github.com/webida/webida-client/tree/master/apps/ide/src/plugins/webida.editor.code-editor.content-assist.calcium#calcium-content-assist-plugin)
  * [webida.editor.code-editor.content-assist.tern](https://github.com/webida/webida-client/blob/master/apps/ide/src/plugins/webida.editor.code-editor.content-assist.tern/README.md#tern-content-assist-plugin)
  * ...
 
