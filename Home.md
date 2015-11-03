@@ -19,7 +19,7 @@
  * Menu System
 
 #### &nbsp; Webida Client Plugins
- * webida.editor.code-editor
+ * [webida.editor.code-editor](https://github.com/webida/webida-client/tree/master/apps/ide/src/plugins/webida.editor.code-editor#codeeditor-plugin)
  * webida.editor.text-editor
  * webida.editor.example.svg
  * webida.editor.example.multi-content
