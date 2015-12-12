@@ -28,7 +28,7 @@
  * [webida.preference](https://github.com/webida/webida-client/blob/master/apps/ide/src/plugins/webida.preference/README.md#preference-plugin)
  * [webida.editor.code-editor.content-assist.calcium](https://github.com/webida/webida-client/tree/master/apps/ide/src/plugins/webida.editor.code-editor.content-assist.calcium#calcium-content-assist-plugin)
  * [webida.editor.code-editor.content-assist.tern](https://github.com/webida/webida-client/blob/master/apps/ide/src/plugins/webida.editor.code-editor.content-assist.tern/README.md#tern-content-assist-plugin)
- * ...
+ * [webida.ide.project-management.run](https://github.com/webida/webida-client/blob/master/apps/ide/src/plugins/webida.ide.project-management.run/README.md#run-configuration-plugin)
 
 ## Contribution Guide
  * Bug Reports
