@@ -36,3 +36,5 @@
  * Documentation
  * Improvements
  * New Features
+ * Code Conventions
+ * Style Guide
