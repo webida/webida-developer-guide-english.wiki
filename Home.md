@@ -12,11 +12,11 @@
  * Creating an Simple Editor
 
 #### &nbsp; Inside Webida Client
- * Overall Architecture
+ * [[Overall Architecture]]
  * [[Plugin System]]
  * [[Event System]]
- * Part System
- * Menu System
+ * [[Part System]]
+ * [[Menu System]]
 
 #### &nbsp; Webida Client Plugins
  * [webida.editor.code-editor](https://github.com/webida/webida-client/tree/master/apps/ide/src/plugins/webida.editor.code-editor#codeeditor-plugin)
