@@ -16,7 +16,7 @@
  * [[Plugin System]]
  * [[Event System]]
  * [[Part System]]
- * [[Menu System]]
+ * [[Command System]]
 
 #### &nbsp; Webida Client Plugins
  * [webida.editor.code-editor](https://github.com/webida/webida-client/tree/master/apps/ide/src/plugins/webida.editor.code-editor#codeeditor-plugin)
