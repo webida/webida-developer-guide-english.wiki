@@ -13,7 +13,7 @@
 
 #### &nbsp; Inside Webida Client
  * Overall Architecture
- * Plugin System
+ * [[Plugin System]]
  * [[Event System]]
  * Part System
  * Menu System
